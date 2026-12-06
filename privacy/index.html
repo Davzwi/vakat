@@ -23,12 +23,12 @@
 
 <main>
 <h1>Privacy Policy</h1>
-<p class="meta">for the Vakat app on iPhone and Android · Last updated: December 1, 2026</p>
+<p class="meta">for the Vakat app on iPhone and Android · Last updated: December 6, 2026</p>
 
 <section class="summary" aria-labelledby="short">
   <h2 id="short">In short</h2>
   <ul>
-    <li>Your prayers stay on your phone. We never get to see what you log.</li>
+    <li>Your prayers stay on your phone. We never get to see what you log. Only with your explicit consent, from version 1.7 your phone reports for the “Countries” list how many prayers you logged in a day, not which ones (<a href="#countries">section 4d</a>).</li>
     <li>Vakat needs no account; an account is optional (<a href="#account">section 4b</a>). There are no ads and no ad tracking. We evaluate how the setup and the subscription page are used, from version 1.6 also which areas of the app you open, which subscriptions there are and, if you tell us, your age group and how you heard about Vakat, without any prayer data (<a href="#purchases">sections 8</a>, <a href="#analytics">9</a> and <a href="#about-you">9a</a>).</li>
     <li>The Circle with friends is optional. Only after your explicit consent does your Circle see your name in the Circle and whether your light is lit today. Even then, your prayer log stays on your phone.</li>
   </ul>
@@ -39,7 +39,7 @@
     <li><a href="#controller">Data controller</a></li>
     <li><a href="#device">What stays on your phone</a></li>
     <li><a href="#location">Location and map services</a></li>
-    <li><a href="#circle">The Circle</a> (with <a href="#likes">4a Likes</a>, <a href="#account">4b Account</a>, <a href="#ask">4c Ask Vakat</a>)</li>
+    <li><a href="#circle">The Circle</a> (with <a href="#likes">4a Likes</a>, <a href="#account">4b Account</a>, <a href="#ask">4c Ask Vakat</a>, <a href="#countries">4d Countries</a>)</li>
     <li><a href="#lock">App Lock</a></li>
     <li><a href="#widgets">Widgets and shortcuts</a></li>
     <li><a href="#notifications">Notifications, alarms, photos and sharing</a></li>
@@ -71,7 +71,7 @@
   <li>saved verses</li>
   <li>your name (optional), your goal, your city, the calculation method, reminders, alarms and other settings</li>
 </ul>
-<p>Prayers, pauses (for example during your period, illness or travel), fasting and your school of thought can reveal something about your religion and your health. The GDPR counts such information among the special categories of personal data (Art. 9 GDPR). That is why it does not leave your device. The only exception is your light in the Circle, if you use it (<a href="#circle">section 4</a>).</p>
+<p>Prayers, pauses (for example during your period, illness or travel), fasting and your school of thought can reveal something about your religion and your health. The GDPR counts such information among the special categories of personal data (Art. 9 GDPR). That is why it does not leave your device. There are exceptions only with your explicit consent: your light in the Circle, if you use it (<a href="#circle">section 4</a>), and, if you count for your country, your country and how many prayers you logged in a day (<a href="#countries">section 4d</a>).</p>
 <p>In “Me” → “Delete all prayer data” you remove all logged prayers, pauses and your streak. When you delete Vakat, iOS deletes the app’s data on your device. Only the Circle’s anonymous ID stays in the keychain, if you used the Circle (<a href="#leaving">section 4.5</a>). On Android, Android deletes all of the app’s data together with Vakat, including the anonymous ID.</p>
 <p class="note">If you use iCloud Backup or back up your iPhone to a computer, iOS includes this data in the backup, as it does for every app. We have no access to it. On Android, Vakat puts nothing into the backup with Google; only if you transfer data directly from device to device when switching to a new phone can Android take it along.</p>
 
@@ -122,7 +122,7 @@
   <li><strong>Leave Circle</strong> deletes your entry in the Circle (name, light, code and when you joined) and your nudges. If you are the last person to leave, the Circle is disbanded. If you started the Circle and leave, the member who has been in it the longest takes over.</li>
   <li><strong>Disband Circle</strong> (only whoever started it) deletes the Circle for everyone, with all names, lights and the code.</li>
   <li><strong>Remove from Circle</strong> (under “Members”, only whoever started it) deletes that person’s entry.</li>
-  <li><strong>Withdraw consent:</strong> you leave the Circle, Vakat deletes your anonymous ID at Firebase and forgets your consent. After that, nothing more is sent to the server.</li>
+  <li><strong>Withdraw consent:</strong> you leave the Circle, Vakat deletes your anonymous ID at Firebase and forgets your consent. After that, nothing more is sent to the server for the Circle.</li>
   <li><strong>Nudges</strong> are deleted by Vakat as soon as you dismiss them, otherwise after one to two days, when either of you opens the Circle again.</li>
 </ul>
 <p>Firebase keeps your anonymous ID until you withdraw your consent. If you delete Vakat without leaving the Circle, your name stays in the Circle; your light goes out by itself. Your name stays until the Circle is disbanded or the person who started it removes you. The ID stays in your device’s keychain: if you reinstall Vakat and consent again, you find your Circle again and can leave it. On Android, the anonymous ID is lost with the app; without an account (<a href="#account">section 4b</a>) you will not find the Circle again. Or write to us and we will delete your entry. To do so, tell us your name in the Circle and the code.</p>
@@ -144,6 +144,12 @@
 <p>Under "Ask Vakat" you can ask questions about prayer on iPhone from version 1.6. When you ask a question, Vakat sends it with the course of this conversation to our server at Google Cloud in Frankfurt am Main (europe-west3) and from there to Google's AI Gemini (Google Cloud, Vertex AI; Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Ireland), which may also process it outside the EU. Google processes it on our behalf as a processor under the <a href="https://cloud.google.com/terms/data-processing-addendum">Cloud Data Processing Addendum</a>.</p>
 <p>This only happens after you have agreed on the page "Before you ask". Because a question about prayer allows conclusions about your faith, the legal basis is your explicit consent (Art. 6(1)(a) and Art. 9(2)(a) GDPR). For this, your device receives an anonymous identifier without name or email address, the same one as for the Circle and likes (Firebase Authentication, section 4.4). We do not store questions or answers; we only count how many questions an identifier asks in a day, so that nobody misuses the service. Your name, your location, your prayer log and your settings are not sent.</p>
 <p>The answers are written by an AI. It can be wrong and does not replace an imam. Under "Privacy" in the app you withdraw your consent with the switch "Send questions to the AI"; after that nothing is sent.</p>
+
+<h2 id="countries">4d. Countries</h2>
+<p>From version 1.7 on iPhone, the “Countries” list in the Circle tab shows how many prayers were logged in each country over the last seven days. When you open it, Vakat loads the list from our server at Google Cloud in Frankfurt am Main (europe-west3); Google processes your IP address to protect against misuse, and nothing else is sent.</p>
+<p>Your prayers are only included if you agree on the page “Count for your country?”. Because a logged prayer allows conclusions about your faith, the legal basis is your explicit consent (Art. 6(1)(a) and Art. 9(2)(a) GDPR). Your device then tells the server your country and how many prayers you logged today and yesterday, five a day at most, never which prayers and never your prayer log. Your country is that of your chosen place, unless you pick another one under “Your country”. It reports whenever your count changes, usually shortly after you log a prayer; so the server also sees when the report arrives. For this, your device signs in with the same anonymous identifier as for the Circle and likes (Firebase Authentication, section 4.4).</p>
+<p>So that no prayer is counted twice, the server keeps your country and your count for these days in Cloud Firestore in Frankfurt am Main, together with the time of your last report, under a key it computes from this identifier, without your name or email address. It deletes this a few days after your last report. The list shows only the total per country and day, never who prayed. If only one person in a country takes part, that country’s number is their number; who it is appears nowhere.</p>
+<p>Under “Privacy” in the app you withdraw your consent with the switch “Count for my country”. Vakat then sends nothing more, takes your count of the last days out again, and the server deletes what it kept about your device.</p>
 
 <h2 id="lock">5. App Lock</h2>
 <p>App Lock uses Apple’s Screen Time, for yourself. You choose which apps are locked in a window provided by Apple. Vakat only receives placeholders (tokens) for this and does not learn which apps or websites you choose or how long you use them.</p>
@@ -225,7 +231,7 @@
 </main>
 
 <footer>
-  <p>Last updated: December 1, 2026 · <a href="https://dopaminedept.org/impressum" hreflang="de">Legal notice</a> · <a href="../datenschutz/" hreflang="de" lang="de">Deutsche Fassung</a></p>
+  <p>Last updated: December 6, 2026 · <a href="https://dopaminedept.org/impressum" hreflang="de">Legal notice</a> · <a href="../datenschutz/" hreflang="de" lang="de">Deutsche Fassung</a></p>
 </footer>
 
 </div>
