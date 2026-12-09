@@ -23,7 +23,7 @@
 
 <main>
 <h1>Privacy Policy</h1>
-<p class="meta">for the Vakat app on iPhone and Android · Last updated: December 6, 2026</p>
+<p class="meta">for the Vakat app on iPhone and Android · Last updated: December 9, 2026</p>
 
 <section class="summary" aria-labelledby="short">
   <h2 id="short">In short</h2>
@@ -182,8 +182,9 @@
 <p>Apple also reports renewals, cancellations and refunds to RevenueCat directly (App Store Server Notifications), including for subscriptions that started before RevenueCat was added. RevenueCat never receives your prayers, pauses, your location, the Circle or the advertising ID; apart from the three details in <a href="#about-you">section 9a</a>, Vakat sets no attributes in RevenueCat. RevenueCat processes the data on our behalf in the USA; the transfer is safeguarded by standard contractual clauses. We keep purchase data as long as needed for the statistics and for tax obligations. The legal basis is our legitimate interest in evaluating our subscriptions (Art. 6(1)(f) GDPR). You can object at any time by email (<a href="#rights">section 12</a>). <a href="https://www.revenuecat.com/privacy">RevenueCat’s privacy policy</a> also applies.</p>
 <p id="plan-test"><strong>Test with and without a free trial:</strong> New users of the iPhone app see the yearly plan with or without a free trial, at random. RevenueCat assigns this to the random ID so that we can see which offer works better; the statistics show per group how many subscriptions there are. The price and terms are always shown on the subscription page before you buy.</p>
 <p><strong>RevenueCat on Android:</strong> There RevenueCat receives the same information from Google Play: your Google Play purchases and subscriptions with the purchase token Google Play issues for each purchase, the country of your Google Play account, device model, Android and app version, and your IP address. Google reports renewals, cancellations and refunds directly to RevenueCat (real-time developer notifications). The automatic collection of device identifiers in RevenueCat is turned off; RevenueCat never receives the advertising ID.</p>
-<p id="offers"><strong>Comeback price:</strong> If you’ve cancelled your subscription or it has ended, Vakat can show you a lower price for the first year. Vakat checks on your device, from your subscription with Apple, whether that’s possible; for Apple’s own win-back offer, Apple decides who gets it. Which offers you’ve already seen or used is remembered only on your device, including in the keychain, so an offer doesn’t start over after reinstalling. None of this goes to the usage analysis (<a href="#analytics">section 9</a>); RevenueCat receives a purchase at a comeback price like any other purchase. Notifications about offers only come if you turn them on in the app (on iPhone under “Me” → “Reminders”, up to version 1.5.1 under “Me” → “Vakat Plus”; on Android under “Me” → “Vakat Plus”); they are local and use no server. On Android, Vakat checks your subscription with Google Play to see whether a comeback price is possible; there is no win-back offer like Apple’s there. Which offers you’ve seen and which subscription you last had, Vakat remembers on Android only in the app’s own storage, without a keychain; after reinstalling, it starts over.</p>
+<p id="offers"><strong>Comeback price:</strong> If you’ve cancelled your subscription or it has ended, Vakat can show you a lower price for the first year. Vakat checks on your device, from your subscription with Apple, whether that’s possible; for Apple’s own win-back offer, Apple decides who gets it. Which offers you’ve already seen or used is remembered only on your device, including in the keychain, so an offer doesn’t start over after reinstalling. From version 1.8 on iPhone, the usage analysis (<a href="#analytics">section 9</a>) only counts whether a comeback price appeared, whether you opened the letter and how it ended, never the price; before that, none of this was sent. RevenueCat receives a purchase at a comeback price like any other purchase. Notifications about offers only come if you turn them on in the app (on iPhone under “Me” → “Reminders”, up to version 1.5.1 under “Me” → “Vakat Plus”; on Android under “Me” → “Vakat Plus”); they are local and use no server. On Android, Vakat checks your subscription with Google Play to see whether a comeback price is possible; there is no win-back offer like Apple’s there. Which offers you’ve seen and which subscription you last had, Vakat remembers on Android only in the app’s own storage, without a keychain; after reinstalling, it starts over.</p>
 <p><strong>Signature for promotional offers:</strong> If you buy a comeback price through a promotional offer, Apple requires a signature from us. Vakat fetches it at that moment from our server at Google Cloud in Frankfurt am Main (europe-west3). Only the subscription and the offer are sent, no name, no identifier and no prayer data. Google processes your IP address to protect against abuse; we store none of it.</p>
+<p id="abandon"><strong>Offer after a cancelled purchase:</strong> If you cancel a purchase in Apple’s window on iPhone, Vakat may show you an offer once: first the question “What’s still holding you back?”, then your first year of Vakat Plus at a lower price. It comes only once per device. If you tap “No thanks” there, this price stays on the paywall for five more days, with a clock until it ends. That you’ve seen it and when the five days end are remembered only on your device, including in the keychain, so it doesn’t start over after reinstalling. Vakat counts whether it appeared, what you tapped and whether you bought there, but never the price (<a href="#analytics">section 9</a>); RevenueCat receives a purchase there like any other purchase.</p>
 
 <h2 id="analytics">9. Usage analysis with Google Analytics</h2>
 <p>So that we can see where the setup gets stuck and how the subscription page works, Vakat uses Google Analytics for Firebase from Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Ireland (together with Google LLC, USA). For this, Vakat sends:</p>
@@ -210,6 +211,20 @@
   <li>the app version you installed Vakat with, as the property “install_version” (if you had Vakat before 1.7: only that fact)</li>
   <li>at every start the state of your subscription, as the property “access_state”: none, free trial, paid or expired (never which plan and never the price)</li>
 </ul>
+<p><strong>From version 1.8</strong>, Vakat on iPhone also sends, if you cancel a purchase in Apple’s window and Vakat then shows you an offer once (<a href="#abandon">section 8</a>):</p>
+<ul>
+  <li>that it appeared and which page, your answer to “What’s still holding you back?” (the price, trying it first, not sure, something else), how you closed it and how long it was open</li>
+  <li>whether you bought there, as a plan of its own “yearly_start”, and as the property “abandon_offer”: shown or bought</li>
+  <li>if it didn’t come although it could have: whether you had already seen it or the App Store didn’t offer it</li>
+  <li>in the five days after, that the paywall showed this price</li>
+</ul>
+<p>And for a comeback price (<a href="#offers">section 8</a>):</p>
+<ul>
+  <li>that it appeared, on a sheet of its own or on the paywall, and what brought it up (by itself, from “Today” or from “Too expensive?”), and the state of your subscription: cancelled, free week cancelled, weekly cancelled, ended or never taken</li>
+  <li>whether you opened the letter yourself or it opened by itself, how you closed the sheet and how long it was open</li>
+  <li>how a purchase there ended: bought, cancelled, waiting for approval, failed, code redeemed or offer expired</li>
+</ul>
+<p>The price, the percentage, the currency and the offer itself are never sent.</p>
 <p>Never sent: your name, your city and your location, your prayer log, pauses, fasting, the Circle and your answers about your prayers (goal, which Asr, what we should support you with). For these questions it only counts whether you answered or skipped.</p>
 <p>Google receives a random app instance ID, device model, iOS and app version, language and roughly your country and region, which are derived from your IP address; Google Analytics does not store the IP address itself. Vakat uses no advertising ID (IDFA), not the identifier for vendors (IDFV) and no Google advertising features. Google processes the data on our behalf, also in the USA; the transfer is based on the EU-US Data Privacy Framework, under which Google is certified. Google Analytics deletes the data after 14 months at the latest.</p>
 <p id="analytics-android"><strong>On Android</strong>, Vakat sends the same information; Google receives the Android version instead of the iOS version. On Android, too, Vakat uses no advertising ID (the permission for it is removed from the app) and no Google advertising features.</p>
@@ -238,7 +253,7 @@
 </main>
 
 <footer>
-  <p>Last updated: December 6, 2026 · <a href="https://dopaminedept.org/impressum" hreflang="de">Legal notice</a> · <a href="../datenschutz/" hreflang="de" lang="de">Deutsche Fassung</a></p>
+  <p>Last updated: December 9, 2026 · <a href="https://dopaminedept.org/impressum" hreflang="de">Legal notice</a> · <a href="../datenschutz/" hreflang="de" lang="de">Deutsche Fassung</a></p>
 </footer>
 
 </div>
