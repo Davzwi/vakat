@@ -23,14 +23,14 @@
 
 <main>
 <h1>Privacy Policy</h1>
-<p class="meta">for the Vakat app on iPhone and Android · Last updated: December 9, 2026</p>
+<p class="meta">for the Vakat app on iPhone and Android · Last updated: December 13, 2026</p>
 
 <section class="summary" aria-labelledby="short">
   <h2 id="short">In short</h2>
   <ul>
     <li>Your prayers stay on your phone. We never get to see what you log. Only with your explicit consent, from version 1.7 your phone reports for the “Countries” list how many prayers you logged in a day, not which ones (<a href="#countries">section 4d</a>).</li>
     <li>Vakat needs no account; an account is optional (<a href="#account">section 4b</a>). There are no ads and no ad tracking. We evaluate how the setup and the subscription page are used, from version 1.6 also which areas of the app you open, which subscriptions there are and, if you tell us, your age group and how you heard about Vakat, without any prayer data (<a href="#purchases">sections 8</a>, <a href="#analytics">9</a> and <a href="#about-you">9a</a>).</li>
-    <li>The Circle with friends is optional. Only after your explicit consent does your Circle see your name in the Circle and whether your light is lit today. Even then, your prayer log stays on your phone.</li>
+    <li>The Circle with friends is optional. Only after your explicit consent does your Circle see your name in the Circle and whether your light is lit today. Even then, your prayer log stays on your phone. In an open Circle (from version 1.9, with its own consent) people you don’t know see this too (<a href="#open">section 4e</a>).</li>
   </ul>
 </section>
 
@@ -39,7 +39,7 @@
     <li><a href="#controller">Data controller</a></li>
     <li><a href="#device">What stays on your phone</a></li>
     <li><a href="#location">Location and map services</a></li>
-    <li><a href="#circle">The Circle</a> (with <a href="#likes">4a Likes</a>, <a href="#account">4b Account</a>, <a href="#ask">4c Ask Vakat</a>, <a href="#countries">4d Countries</a>)</li>
+    <li><a href="#circle">The Circle</a> (with <a href="#likes">4a Likes</a>, <a href="#account">4b Account</a>, <a href="#ask">4c Ask Vakat</a>, <a href="#countries">4d Countries</a>, <a href="#open">4e Open Circles</a>, <a href="#quran-audio">4f Listening to the Quran</a>)</li>
     <li><a href="#lock">App Lock</a></li>
     <li><a href="#widgets">Widgets and shortcuts</a></li>
     <li><a href="#notifications">Notifications, alarms, photos and sharing</a></li>
@@ -105,7 +105,7 @@
 <p>Never shared: your prayer log, other prayers, pauses, missed prayers, fasting, your city and your location. “Not logged”, “no” and “Paused” look the same in the Circle: the light is off.</p>
 
 <h3 id="visible">4.3 Who sees it, and why</h3>
-<p>This information is used only to make the Circle work. Only the members of your Circle can see it (up to 8 people). Nudges are seen only by the sender and the recipient. Whoever started the Circle can remove people and disband the Circle.</p>
+<p>This information is used only to make the Circle work. Only the members of your Circle can see it (up to 8 people; in an open Circle up to 100, <a href="#open">section 4e</a>). Nudges are seen only by the sender and the recipient. Whoever started the Circle can remove people and disband the Circle.</p>
 
 <h3 id="provider">4.4 Provider and storage location</h3>
 <p>The Circle runs on Firebase by Google. Google processes the data on our behalf as a processor; the <a href="https://firebase.google.com/terms/data-processing-terms">Firebase Data Processing and Security Terms</a> apply.</p>
@@ -128,7 +128,13 @@
 <p>Firebase keeps your anonymous ID until you withdraw your consent. If you delete Vakat without leaving the Circle, your name stays in the Circle; your light goes out by itself. Your name stays until the Circle is disbanded or the person who started it removes you. The ID stays in your device’s keychain: if you reinstall Vakat and consent again, you find your Circle again and can leave it. On Android, the anonymous ID is lost with the app; without an account (<a href="#account">section 4b</a>) you will not find the Circle again. Or write to us and we will delete your entry. To do so, tell us your name in the Circle and the code.</p>
 
 <h3 id="report">4.6 Hiding and reporting</h3>
-<p>Long-press a name in the Circle: <strong>Hide name</strong> no longer shows that name and its nudges on your device; which names you hide is stored only on your device. <strong>Report</strong> opens an e-mail to us with that name and the Circle code; you decide whether to send it. We use it only to look into the report and to reply to you (Art. 6(1)(f) GDPR), and delete it once the matter is settled.</p>
+<p>Long-press a name in the Circle: <strong>Hide name</strong> no longer shows that name and its nudges on your device; which names you hide is stored on your device, and on the server only if you have switched on “Notification for nudges” (<a href="#nudges">section 4.7</a>). <strong>Report</strong> opens an e-mail to us with that name and the Circle code; you decide whether to send it. We use it only to look into the report and to reply to you (Art. 6(1)(f) GDPR), and delete it once the matter is settled.</p>
+
+<h3 id="nudges">4.7 Notification for nudges</h3>
+<p>From version 1.9 on iPhone, in a Circle with friends you can have a notification sent to you when someone nudges you. It is off until you switch on “Notification for nudges” in the Circle. Open Circles do not have it.</p>
+<p>If you switch it on, Vakat stores an entry under your ID in Cloud Firestore in Frankfurt am Main, Germany (region europe-west3): the address at which Apple delivers notifications to your iPhone (device token), the language of your app, and the IDs of the members you have hidden, so that their nudges do not trigger a notification. Only you can read and change it; other members cannot see it.</p>
+<p>When someone nudges you, our server at Google Cloud in Frankfurt am Main looks up the nudge and sends the fixed sentence with the name in the Circle (“… is thinking of you at Fajr”) to your iPhone through Apple’s notification service (Apple Push Notification service). Apple processes the device token and the sentence as a controller in its own right, also in the US; <a href="https://www.apple.com/legal/privacy/">Apple’s Privacy Policy</a> applies. The server logs neither names nor device tokens. Vakat does not use Firebase Cloud Messaging for this.</p>
+<p>The legal basis is your consent (Art. 6(1)(a) and Art. 9(2)(a) GDPR). You withdraw it with the same switch. The entry is deleted when you switch it off, leave the Circle, withdraw your consent for the Circle, sign out or delete your account, and also as soon as Apple reports that the device no longer exists at that address.</p>
 
 <h2 id="likes">4a. Likes on verses</h2>
 <p>Your heart on a verse stays on your device. At your first like, Vakat asks whether it should be counted anonymously. Only if you choose “Count anonymously” does Vakat also count your likes on the server, so that you and others can see how many people like a verse. Cloud Firestore in Frankfurt am Main (europe-west3) then keeps only one number per verse, not who liked it; each like changes it by one. For this, your device signs in with the same anonymous ID as for the Circle (Firebase Authentication, section 4.4). Because a like on a verse of the Quran can reveal something about your faith, the legal basis is your explicit consent (Art. 6(1)(a) and Art. 9(2)(a) GDPR). Under “Privacy” in the app you withdraw it with a switch; Vakat then takes your likes back off the numbers and sends nothing more. If you choose “Only on my phone”, nothing goes to the server and you see no numbers.</p>
@@ -151,6 +157,20 @@
 <p>So that no prayer is counted twice, the server keeps your country and your count for these days in Cloud Firestore in Frankfurt am Main, together with the time of your last report, under a key it computes from this identifier, without your name or email address. It deletes this a few days after your last report. The list shows only the total per country and day, never who prayed. If only one person in a country takes part, that country’s number is their number; who it is appears nowhere.</p>
 <p>Under “Privacy” in the app you withdraw your consent with the switch “Count for my country”. Vakat then sends nothing more, takes your count of the last days out again, and the server deletes what it kept about your device.</p>
 
+<h2 id="open">4e. Open Circles</h2>
+<p>From version 1.9 on iPhone there are open Circles next to the Circle with friends. Anyone who uses Vakat can join an open Circle, including people you don’t know; it has up to 100 members. You are only ever in one Circle.</p>
+<p>Because strangers see your name in the Circle and your light there, Vakat asks for your explicit consent to open Circles separately, in addition to the consent for the Circle (section 4.1; Art. 6(1)(a) and Art. 9(2)(a) GDPR). Without it Vakat shows no list, and you can neither start an open Circle nor join one, not even with a code or link.</p>
+<p>About you, the same is stored as in every Circle (section 4.2): your name in the Circle, your light, the code, when you joined, and the anonymous identifier. All members of the open Circle can see your name and your light; in large Circles the app shows only part of them. In addition, the Circle is in a list that anyone in Vakat can see: with the Circle’s name, its code, the number of people and when it was started. People’s names are not in this list.</p>
+<p>Whoever starts an open Circle chooses its name. Before it appears in the list, our server at Google Cloud in Frankfurt am Main (europe-west3) checks it against a word list and only then enters it; Google processes the IP address to protect against misuse, and the name is not logged. Your own name is checked by the app on your device against the same word list. A word list does not catch everything: you can hide a name that bothers you or report it to us (section 4.6), and you report a Circle in the list by pressing and holding it. After a report we can delete a Circle or an entry (Art. 6(1)(f) GDPR).</p>
+<p>There are no messages and no nudges in open Circles. An open Circle ends when the last person leaves; whoever started it can remove people but cannot disband it for others.</p>
+<p>“Leave Circle” deletes your entry as described in section 4.5. Under “Privacy” in the app you withdraw your consent with the switch “Open Circles”; you then leave the open Circle, and your name and your light are deleted from it.</p>
+
+<h2 id="quran-audio">4f. Listening to the Quran</h2>
+<p>From version 1.9 on iPhone, in the Quran you can listen to a human recitation, verse by verse, and the page turns along. The recordings and the times at which each verse begins come from the Quran Foundation, Inc. (USA), a non-profit organisation; the recordings are delivered by its service QuranicAudio through the BunnyCDN network.</p>
+<p>When you tap "Listen", Vakat asks our server at Google Cloud in Frankfurt am Main (europe-west3) where the recording of this sura by this reciter is and when each verse begins. Only the reciter and the sura are sent, with the same anonymous identifier as for the Circle, likes and "Ask Vakat" (Firebase Authentication, section 4.4). Our server stores none of it; only in memory does it count how often an identifier asks in a day, so that nobody misuses the service. Your device loads the recording itself directly from QuranicAudio. In doing so, the Quran Foundation and its delivery service see your IP address, which sura by which reciter you listen to, and when. The Quran Foundation's privacy policy does not say how long they keep this (<a href="https://quran.com/privacy">quran.com/privacy</a>).</p>
+<p>This only happens after you have agreed on the page "Before you listen". Because listening to the Quran allows conclusions about your faith, the legal basis is your explicit consent (Art. 6(1)(a) and Art. 9(2)(a) GDPR). The Quran Foundation is based in the USA and, as far as we know, is not certified under the EU-US Data Privacy Framework. The transfer there is therefore also based on your explicit consent (Art. 49(1)(a) GDPR). The risk: authorities in the USA can access such data without you having the same rights there as in the EU.</p>
+<p>Where you are listening and which reciter you chose is remembered only by your device. If you download a sura to listen without a connection, it is kept only in Vakat's storage on your device, not in your backup. To keep it current, Vakat asks our server at most every three days whether the recording still exists, and replaces or deletes it if it has changed or is gone. Under "Privacy" in the app you withdraw your consent with the switch "Listen to the Quran"; then nothing is played or sent any more, and downloaded suras are deleted.</p>
+
 <h2 id="lock">5. App Lock</h2>
 <p>App Lock uses Apple’s Screen Time, for yourself. You choose which apps are locked in a window provided by Apple. Vakat only receives placeholders (tokens) for this and does not learn which apps or websites you choose or how long you use them.</p>
 <p>So that the lock knows when to let you back in, Vakat keeps the following in a shared storage area on your device (App Group): your lock settings, which prayers of the days around today are logged, whether you have just postponed the lock, and whether a pause is on. Only Vakat and its extensions read this storage. Your prayer log is not in it, and none of it leaves your device.</p>
@@ -163,7 +183,7 @@
 
 <h2 id="notifications">7. Notifications, alarms, photos and sharing</h2>
 <ul>
-  <li><strong>Reminders and the Fajr alarm</strong> are local iOS notifications and alarms. They are scheduled on your device, without a server. This also applies to the reminder before your free trial ends. On Android, they are local Android notifications and alarms, also without a server.</li>
+  <li><strong>Reminders and the Fajr alarm</strong> are local iOS notifications and alarms. They are scheduled on your device, without a server. This also applies to the reminder before your free trial ends. The only notification that comes through a server is the one for a nudge in the Circle, and only if you have switched it on (<a href="#nudges">section 4.7</a>). On Android, they are local Android notifications and alarms, also without a server.</li>
   <li><strong>Camera (photo task, App Lock photo and prayer check):</strong> Vakat only uses the camera when you switch it on. For the Fajr alarm’s photo task and for unlocking the App Lock with a photo, you take one photo of what you chose, for example your prayer mat. It stays on your device only, not in backups; if the alarm and the App Lock have the same motif, they use the same photo. It is deleted as soon as neither the alarm nor the App Lock needs it. Your iPhone compares the morning photo or the photo to unlock your apps with Apple’s image recognition directly on the device and then discards it; it is never stored. For the prayer check of the App Lock and the Fajr alarm, your iPhone reads only your posture from the camera picture (takbir, standing, rukuʿ); nothing is recorded or stored. None of this is sent.</li>
   <li id="camera-android"><strong>Camera on Android and ML Kit:</strong> On Android, the setup photo is kept in the app’s own storage, not in backups, and is deleted as described above. Your phone compares the morning photo or the photo to unlock your apps with Vakat’s own image comparison directly on the device and then discards it; it also recognizes a sink with the image labeling of ML Kit, a Google library that runs on the device. For the prayer check, your phone reads your posture with ML Kit’s pose detection, also on the device; nothing is recorded or stored. Pictures and postures never leave your device. ML Kit does, however, send usage and performance data to Google (Google LLC): device manufacturer and model, Android version, app name and version, a random per-installation ID, how long the recognition took, image format and size, and error codes. Google uses this data to run ML Kit, find bugs and improve it, transfers it encrypted and does not pass it on to third parties (<a href="https://developers.google.com/ml-kit/android-data-disclosure">Google’s disclosure</a>); the transfer to the USA is based on the EU-US Data Privacy Framework. If you use these features, this cannot be turned off in Vakat. The legal basis is our legitimate interest in image recognition that runs on the device instead of sending pictures (Art. 6(1)(f) GDPR).</li>
   <li><strong>Photos:</strong> Vakat only asks for permission to add photos, so that you can save cards and verses as images or videos to your Photos. Vakat cannot see your photos. On Android, Vakat saves images and videos to your gallery, from Android 10 without a permission, before that with the storage access Android asks for. Vakat does not read your photos there either.</li>
@@ -253,7 +273,7 @@
 </main>
 
 <footer>
-  <p>Last updated: December 9, 2026 · <a href="https://dopaminedept.org/impressum" hreflang="de">Legal notice</a> · <a href="../datenschutz/" hreflang="de" lang="de">Deutsche Fassung</a></p>
+  <p>Last updated: December 13, 2026 · <a href="https://dopaminedept.org/impressum" hreflang="de">Legal notice</a> · <a href="../datenschutz/" hreflang="de" lang="de">Deutsche Fassung</a></p>
 </footer>
 
 </div>
