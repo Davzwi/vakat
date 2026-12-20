@@ -23,13 +23,14 @@
 
 <main>
 <h1>Privacy Policy</h1>
-<p class="meta">for the Vakat app on iPhone and Android · Last updated: December 13, 2026</p>
+<p class="meta">for the Vakat app on iPhone and Android · Last updated: December 20, 2026</p>
 
 <section class="summary" aria-labelledby="short">
   <h2 id="short">In short</h2>
   <ul>
     <li>Your prayers stay on your phone. We never get to see what you log. Only with your explicit consent, from version 1.7 (on Android from version 1.9) your phone reports for the “Countries” list how many prayers you logged in a day, not which ones (<a href="#countries">section 4d</a>).</li>
     <li>Vakat needs no account; an account is optional (<a href="#account">section 4b</a>). There are no ads and no ad tracking. We evaluate how the setup and the subscription page are used, from version 1.6 (on Android from version 1.9) also which areas of the app you open, which subscriptions there are and, if you tell us, your age group and how you heard about Vakat, without any prayer data (<a href="#purchases">sections 8</a>, <a href="#analytics">9</a> and <a href="#about-you">9a</a>).</li>
+    <li>You only get emails with tips and offers from version 1.9.1 if you turn them on yourself, only with an account and from age 18. We do not count whether you open them (<a href="#mails">section 4g</a>).</li>
     <li>The Circle with friends is optional. Only after your explicit consent does your Circle see your name in the Circle and whether your light is lit today. Even then, your prayer log stays on your phone. In an open Circle (from version 1.9, with its own consent) people you don’t know see this too (<a href="#open">section 4e</a>).</li>
   </ul>
 </section>
@@ -39,7 +40,7 @@
     <li><a href="#controller">Data controller</a></li>
     <li><a href="#device">What stays on your phone</a></li>
     <li><a href="#location">Location and map services</a></li>
-    <li><a href="#circle">The Circle</a> (with <a href="#likes">4a Likes</a>, <a href="#account">4b Account</a>, <a href="#ask">4c Ask Vakat</a>, <a href="#countries">4d Countries</a>, <a href="#open">4e Open Circles</a>, <a href="#quran-audio">4f Listening to the Quran</a>)</li>
+    <li><a href="#circle">The Circle</a> (with <a href="#likes">4a Likes</a>, <a href="#account">4b Account</a>, <a href="#ask">4c Ask Vakat</a>, <a href="#countries">4d Countries</a>, <a href="#open">4e Open Circles</a>, <a href="#quran-audio">4f Listening to the Quran</a>, <a href="#mails">4g Tips and offers by email</a>)</li>
     <li><a href="#lock">App Lock</a></li>
     <li><a href="#widgets">Widgets and shortcuts</a></li>
     <li><a href="#notifications">Notifications, alarms, photos and sharing</a></li>
@@ -172,6 +173,13 @@
 <p>Where you are listening and which reciter you chose is remembered only by your device. If you download a sura to listen without a connection, it is kept only in Vakat's storage on your device, not in your backup. To keep it current, Vakat asks our server at most every three days whether the recording still exists, and replaces or deletes it if it has changed or is gone. Under "Privacy" in the app you withdraw your consent with the switch "Listen to the Quran"; then nothing is played or sent any more, and downloaded suras are deleted.</p>
 <p>For this service we commit to the following: we answer questions about your data within 30 days. If we learn of a security incident affecting this service, we report it to the Quran Foundation within 24 hours. We change the key our server uses with the Quran Foundation at least once a year, and immediately if we suspect misuse.</p>
 
+<h2 id="mails">4g. Tips and offers by email</h2>
+<p>From version 1.9.1 you can have Vakat send you an email now and then: tips about Vakat, news and offers for Vakat Plus. This only works with an account (<a href="#account">section 4b</a>) and only if you turn it on yourself: with the box “Tips and offers by email” under the sign-in buttons (it is never ticked in advance) or with the switch under “Me” → “Account”. Only from age 18: if you then give an age under 18 in the setup, the box does not count.</p>
+<p>For this, Vakat stores in Cloud Firestore in Frankfurt am Main (europe-west3) your account’s email address (with “Sign in with Apple” and a hidden address, Apple’s relay address), your language, whether you use iPhone or Android, and when, where and with which wording you agreed. The emails are sent through Mailjet (Mailjet GmbH, Berlin, a Sinch company; servers at Google Cloud in Frankfurt and Belgium) as a processor; Mailjet receives your address, your language and your system for this. For every email Vakat turns off the counting of opens and clicks: we do not see whether you open an email or tap a link. Your prayer log, your name, your city and anything else from the app never go to Mailjet.</p>
+<p>If you signed in with email and password, you first get an email with a link; Vakat only writes to you once you confirm it. Without confirmation, Vakat deletes the entry after 30 days.</p>
+<p>You can unsubscribe at any time: with the link in every email, with the switch under “Me” → “Account” or under “Privacy” in the app, and by deleting your account. Vakat then takes your address off the list and deletes it at Mailjet. We keep the proof of your consent and of its end (address, times, wording) for three years so that we can show we only wrote to you with your consent; after that Firestore deletes it by itself.</p>
+<p>Because an address in a prayer app allows conclusions about your faith, the legal basis is your explicit consent (Art. 6(1)(a) and Art. 9(2)(a) GDPR; for the emails themselves § 174 of the Austrian Telecommunications Act 2021). Vakat does not offer the emails in Turkey.</p>
+
 <h2 id="lock">5. App Lock</h2>
 <p>App Lock uses Apple’s Screen Time, for yourself. You choose which apps are locked in a window provided by Apple. Vakat only receives placeholders (tokens) for this and does not learn which apps or websites you choose or how long you use them.</p>
 <p>So that the lock knows when to let you back in, Vakat keeps the following in a shared storage area on your device (App Group): your lock settings, which prayers of the days around today are logged, whether you have just postponed the lock, and whether a pause is on. Only Vakat and its extensions read this storage. Your prayer log is not in it, and none of it leaves your device.</p>
@@ -201,7 +209,7 @@
   <li>if you give them during setup: your age group, how you heard about Vakat and the figures you chose (woman or man), see <a href="#about-you">section 9a</a></li>
 </ul>
 <p>Apple also reports renewals, cancellations and refunds to RevenueCat directly (App Store Server Notifications), including for subscriptions that started before RevenueCat was added. RevenueCat never receives your prayers, pauses, your location, the Circle or the advertising ID; apart from the three details in <a href="#about-you">section 9a</a>, Vakat sets no attributes in RevenueCat. RevenueCat processes the data on our behalf in the USA; the transfer is safeguarded by standard contractual clauses. We keep purchase data as long as needed for the statistics and for tax obligations. The legal basis is our legitimate interest in evaluating our subscriptions (Art. 6(1)(f) GDPR). You can object at any time by email (<a href="#rights">section 12</a>). <a href="https://www.revenuecat.com/privacy">RevenueCat’s privacy policy</a> also applies.</p>
-<p id="plan-test"><strong>Test with and without a free trial:</strong> New users of the iPhone app see the yearly plan with or without a free trial, at random. RevenueCat assigns this to the random ID so that we can see which offer works better; the statistics show per group how many subscriptions there are. The price and terms are always shown on the subscription page before you buy.</p>
+<p id="plan-test"><strong>Test with two prices:</strong> If you cancel a purchase in the iPhone app, you get one offer for the first year, at one of two prices, at random. RevenueCat assigns this to the random ID so that we can see which price works better; the statistics show per group how many subscriptions there are. The price and terms are always shown on the subscription page before you buy.</p>
 <p><strong>RevenueCat on Android:</strong> There RevenueCat receives the same information from Google Play: your Google Play purchases and subscriptions with the purchase token Google Play issues for each purchase, the country of your Google Play account, device model, Android and app version, and your IP address. Google reports renewals, cancellations and refunds directly to RevenueCat (real-time developer notifications). The automatic collection of device identifiers in RevenueCat is turned off; RevenueCat never receives the advertising ID.</p>
 <p id="offers"><strong>Comeback price:</strong> If you’ve cancelled your subscription or it has ended, Vakat can show you a lower price for the first year. Vakat checks on your device, from your subscription with Apple, whether that’s possible; for Apple’s own win-back offer, Apple decides who gets it. Which offers you’ve already seen or used is remembered only on your device, including in the keychain, so an offer doesn’t start over after reinstalling. From version 1.8, on Android from version 1.9, the usage analysis (<a href="#analytics">section 9</a>) only counts whether a comeback price appeared, whether you opened the letter and how it ended, never the price; before that, none of this was sent. RevenueCat receives a purchase at a comeback price like any other purchase. Notifications about offers only come if you turn them on in the app (on iPhone under “Me” → “Reminders”, up to version 1.5.1 under “Me” → “Vakat Plus”; on Android under “Me” → “Reminders”, up to version 1.5 under “Me” → “Vakat Plus”); they are local and use no server. On Android, Vakat checks your subscription with Google Play to see whether a comeback price is possible; there is no win-back offer like Apple’s there. Which offers you’ve seen and which subscription you last had, Vakat remembers on Android only in the app’s own storage, without a keychain; after reinstalling, it starts over.</p>
 <p><strong>Signature for promotional offers:</strong> If you buy a comeback price through a promotional offer, Apple requires a signature from us. Vakat fetches it at that moment from our server at Google Cloud in Frankfurt am Main (europe-west3). Only the subscription and the offer are sent, no name, no identifier and no prayer data. Google processes your IP address to protect against abuse; we store none of it.</p>
@@ -222,7 +230,7 @@
   <li>on the first page of the setup, whether you signed in or skipped (never with what, and nothing from your account)</li>
   <li>whether and at which step you leave the app during the setup, whether you come back, and how many times the setup has been started on the device</li>
   <li>on the subscription page: how long the prices take to load, whether you scroll, how long Apple’s or Google’s purchase sheet was open, which attempt it was and, for an error, its kind</li>
-  <li>on iPhone only: which group of the test with and without a free trial you belong to (<a href="#purchases">section 8</a>), as the property “trial_arm”</li>
+  <li>on iPhone only: whether your yearly plan was offered with or without a free trial, as the property “trial_arm”</li>
   <li>after the purchase: which areas of the app you open (Today, Overview, Verses, Circle, Me) and that you switch on the Fajr alarm or the App Lock; never what you do there, and never anything about your prayers</li>
 </ul>
 <p><strong>From version 1.7</strong>, on Android from version 1.9, Vakat also sends:</p>
@@ -274,7 +282,7 @@
 </main>
 
 <footer>
-  <p>Last updated: December 13, 2026 · <a href="https://dopaminedept.org/impressum" hreflang="de">Legal notice</a> · <a href="../datenschutz/" hreflang="de" lang="de">Deutsche Fassung</a></p>
+  <p>Last updated: December 20, 2026 · <a href="https://dopaminedept.org/impressum" hreflang="de">Legal notice</a> · <a href="../datenschutz/" hreflang="de" lang="de">Deutsche Fassung</a></p>
 </footer>
 
 </div>
